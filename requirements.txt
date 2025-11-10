@@ -1,0 +1,17 @@
+torch               # PyTorch (CPU will be installed; MPS works for acceleration)
+transformers
+sentence-transformers
+datasets
+faiss-cpu           # If this fails on Apple Silicon, we’ll replace it with a fallback
+scikit-learn
+pandas
+numpy
+tqdm
+streamlit
+pdfminer.six
+nltk
+spacy
+shap
+lime
+python-dotenv
+

@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Data files
+evidence_data/
+*.faiss
+*.npy
+*.json
+
+# OS / Editor
+.DS_Store
+
+# Streamlit cache
+.streamlit/
+
